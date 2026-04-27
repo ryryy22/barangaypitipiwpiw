@@ -1,0 +1,468 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Host: 127.0.0.1
+-- Generation Time: Apr 27, 2026 at 05:04 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.2.12
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `coffeeshop.`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `orders`
+--
+
+CREATE TABLE `orders` (
+  `id` int(11) NOT NULL,
+  `created_at` datetime NOT NULL DEFAULT current_timestamp(),
+  `user_id` int(11) DEFAULT NULL,
+  `username` varchar(100) DEFAULT NULL,
+  `product_name` varchar(100) DEFAULT NULL,
+  `product_price` decimal(10,2) DEFAULT NULL,
+  `quantity` int(11) DEFAULT NULL,
+  `product_id` int(11) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `orders`
+--
+
+INSERT INTO `orders` (`id`, `created_at`, `user_id`, `username`, `product_name`, `product_price`, `quantity`, `product_id`) VALUES
+(1, '2025-07-30 11:59:02', NULL, NULL, NULL, NULL, NULL, NULL),
+(2, '2025-07-30 11:59:06', NULL, NULL, NULL, NULL, NULL, NULL),
+(3, '2025-07-30 13:22:43', NULL, NULL, NULL, NULL, NULL, NULL),
+(4, '2025-07-30 13:22:43', NULL, NULL, NULL, NULL, NULL, NULL),
+(5, '2025-07-30 13:22:48', NULL, NULL, NULL, NULL, NULL, NULL),
+(6, '2025-07-30 13:22:53', NULL, NULL, NULL, NULL, NULL, NULL),
+(7, '2025-07-30 13:22:59', NULL, NULL, NULL, NULL, NULL, NULL),
+(8, '2025-07-30 13:27:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(9, '2025-07-30 13:27:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(10, '2025-07-30 13:27:45', NULL, NULL, NULL, NULL, NULL, NULL),
+(11, '2025-07-31 06:42:36', NULL, NULL, NULL, NULL, NULL, NULL),
+(12, '2025-07-31 07:57:38', NULL, NULL, NULL, NULL, NULL, NULL),
+(13, '2025-07-31 07:57:44', NULL, NULL, NULL, NULL, NULL, NULL),
+(14, '2025-07-31 08:01:25', NULL, NULL, NULL, NULL, NULL, NULL),
+(15, '2025-07-31 11:46:19', NULL, NULL, NULL, NULL, NULL, NULL),
+(16, '2025-07-31 11:46:25', NULL, NULL, NULL, NULL, NULL, NULL),
+(17, '2025-08-01 06:47:38', NULL, NULL, NULL, NULL, NULL, NULL),
+(18, '2025-08-01 09:27:41', NULL, NULL, NULL, NULL, NULL, NULL),
+(19, '2025-08-01 09:27:46', NULL, NULL, NULL, NULL, NULL, NULL),
+(20, '2025-08-01 09:31:17', NULL, NULL, NULL, NULL, NULL, NULL),
+(21, '2025-08-01 09:35:16', NULL, NULL, NULL, NULL, NULL, NULL),
+(22, '2025-08-01 09:45:52', NULL, NULL, NULL, NULL, NULL, NULL),
+(23, '2025-08-01 09:46:50', NULL, NULL, NULL, NULL, NULL, NULL),
+(24, '2025-08-01 09:50:10', NULL, NULL, NULL, NULL, NULL, NULL),
+(25, '2025-08-01 10:33:34', NULL, NULL, NULL, NULL, NULL, NULL),
+(26, '2025-08-01 10:33:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(27, '2025-08-01 10:33:46', NULL, NULL, NULL, NULL, NULL, NULL),
+(28, '2025-08-02 18:23:10', NULL, NULL, NULL, NULL, NULL, NULL),
+(29, '2025-08-02 18:23:10', NULL, NULL, NULL, NULL, NULL, NULL),
+(30, '2025-08-02 18:23:15', NULL, NULL, NULL, NULL, NULL, NULL),
+(31, '2025-08-02 18:24:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(32, '2025-08-02 18:30:34', NULL, NULL, NULL, NULL, NULL, NULL),
+(33, '2025-08-02 18:30:36', NULL, NULL, NULL, NULL, NULL, NULL),
+(34, '2025-08-02 18:30:37', NULL, NULL, NULL, NULL, NULL, NULL),
+(35, '2025-08-02 18:30:45', NULL, NULL, NULL, NULL, NULL, NULL),
+(36, '2025-08-02 18:30:47', NULL, NULL, NULL, NULL, NULL, NULL),
+(37, '2025-08-02 18:30:47', NULL, NULL, NULL, NULL, NULL, NULL),
+(38, '2025-08-02 18:32:25', NULL, NULL, NULL, NULL, NULL, NULL),
+(39, '2025-08-02 18:32:41', NULL, NULL, NULL, NULL, NULL, NULL),
+(40, '2025-08-02 19:12:50', NULL, NULL, NULL, NULL, NULL, NULL),
+(41, '2025-08-02 19:12:54', NULL, NULL, NULL, NULL, NULL, NULL),
+(42, '2025-08-03 11:07:31', NULL, NULL, NULL, NULL, NULL, NULL),
+(43, '2025-08-03 11:07:31', NULL, NULL, NULL, NULL, NULL, NULL),
+(44, '2025-08-03 11:07:36', NULL, NULL, NULL, NULL, NULL, NULL),
+(45, '2025-08-03 11:08:20', NULL, NULL, NULL, NULL, NULL, NULL),
+(46, '2025-08-03 11:08:27', NULL, NULL, NULL, NULL, NULL, NULL),
+(47, '2025-08-03 11:11:18', NULL, NULL, NULL, NULL, NULL, NULL),
+(48, '2025-08-03 11:11:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(49, '2025-08-03 11:11:52', NULL, NULL, NULL, NULL, NULL, NULL),
+(50, '2025-08-03 13:53:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(51, '2025-08-03 13:53:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(52, '2025-08-03 13:53:14', NULL, NULL, NULL, NULL, NULL, NULL),
+(53, '2025-08-03 13:53:17', NULL, NULL, NULL, NULL, NULL, NULL),
+(54, '2025-08-03 13:53:20', NULL, NULL, NULL, NULL, NULL, NULL),
+(55, '2025-08-03 13:53:36', NULL, NULL, NULL, NULL, NULL, NULL),
+(56, '2025-08-03 13:53:36', NULL, NULL, NULL, NULL, NULL, NULL),
+(57, '2025-08-04 14:01:55', NULL, NULL, NULL, NULL, NULL, NULL),
+(58, '2025-08-04 14:34:30', NULL, NULL, NULL, NULL, NULL, NULL),
+(59, '2025-08-04 14:34:37', NULL, NULL, NULL, NULL, NULL, NULL),
+(60, '2025-08-04 14:34:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(61, '2025-08-04 14:34:39', NULL, NULL, NULL, NULL, NULL, NULL),
+(62, '2025-08-04 14:34:40', NULL, NULL, NULL, NULL, NULL, NULL),
+(63, '2025-08-04 18:26:41', NULL, NULL, NULL, NULL, NULL, NULL),
+(64, '2025-08-04 18:28:13', NULL, NULL, NULL, NULL, NULL, NULL),
+(65, '2025-08-04 18:28:13', NULL, NULL, NULL, NULL, NULL, NULL),
+(66, '2025-08-04 18:32:42', NULL, NULL, NULL, NULL, NULL, NULL),
+(67, '2025-08-04 18:32:42', NULL, NULL, NULL, NULL, NULL, NULL),
+(68, '2025-08-04 18:37:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(69, '2025-08-04 18:37:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(70, '2025-08-06 22:02:51', NULL, NULL, NULL, NULL, NULL, NULL),
+(71, '2025-08-06 22:14:01', NULL, NULL, NULL, NULL, NULL, NULL),
+(72, '2025-08-06 22:14:19', NULL, NULL, NULL, NULL, NULL, NULL),
+(73, '2025-08-06 22:21:00', NULL, NULL, NULL, NULL, NULL, NULL),
+(74, '2025-08-06 22:21:03', NULL, NULL, NULL, NULL, NULL, NULL),
+(75, '2025-08-06 22:21:33', NULL, NULL, NULL, NULL, NULL, NULL),
+(76, '2025-08-06 22:28:41', NULL, NULL, NULL, NULL, NULL, NULL),
+(77, '2025-08-06 22:28:45', NULL, NULL, NULL, NULL, NULL, NULL),
+(78, '2025-08-06 22:28:50', NULL, NULL, NULL, NULL, NULL, NULL),
+(79, '2025-08-06 22:28:55', NULL, NULL, NULL, NULL, NULL, NULL),
+(80, '2025-08-06 23:04:55', NULL, NULL, NULL, NULL, NULL, NULL),
+(81, '2025-08-06 23:05:00', NULL, NULL, NULL, NULL, NULL, NULL),
+(82, '2025-08-06 23:05:05', NULL, NULL, NULL, NULL, NULL, NULL),
+(83, '2025-08-06 23:05:09', NULL, NULL, NULL, NULL, NULL, NULL),
+(84, '2025-08-06 23:05:12', NULL, NULL, NULL, NULL, NULL, NULL),
+(85, '2025-08-06 23:05:15', NULL, NULL, NULL, NULL, NULL, NULL),
+(86, '2025-08-07 00:05:16', NULL, NULL, NULL, NULL, NULL, NULL),
+(87, '2025-08-07 00:05:21', NULL, NULL, NULL, NULL, NULL, NULL),
+(88, '2025-08-07 00:05:26', NULL, NULL, NULL, NULL, NULL, NULL),
+(89, '2025-08-07 00:05:28', NULL, NULL, NULL, NULL, NULL, NULL),
+(90, '2025-08-07 00:05:30', NULL, NULL, NULL, NULL, NULL, NULL),
+(91, '2025-08-07 00:05:40', NULL, NULL, NULL, NULL, NULL, NULL),
+(92, '2025-08-07 00:05:42', NULL, NULL, NULL, NULL, NULL, NULL),
+(93, '2025-08-07 00:05:44', NULL, NULL, NULL, NULL, NULL, NULL),
+(94, '2025-08-07 00:05:46', NULL, NULL, NULL, NULL, NULL, NULL),
+(95, '2025-08-07 00:06:02', NULL, NULL, NULL, NULL, NULL, NULL),
+(96, '2025-08-07 00:06:06', NULL, NULL, NULL, NULL, NULL, NULL),
+(97, '2025-08-07 00:06:08', NULL, NULL, NULL, NULL, NULL, NULL),
+(98, '2025-08-07 00:06:09', NULL, NULL, NULL, NULL, NULL, NULL),
+(99, '2025-08-07 08:43:46', NULL, NULL, NULL, NULL, NULL, NULL),
+(100, '2025-08-08 09:45:48', NULL, NULL, NULL, NULL, NULL, NULL),
+(101, '2025-08-08 09:45:48', NULL, NULL, NULL, NULL, NULL, NULL),
+(102, '2025-08-08 09:45:52', NULL, NULL, NULL, NULL, NULL, NULL),
+(103, '2025-08-08 09:45:52', NULL, NULL, NULL, NULL, NULL, NULL),
+(104, '2025-08-08 09:45:55', NULL, NULL, NULL, NULL, NULL, NULL),
+(105, '2025-08-08 09:45:58', NULL, NULL, NULL, NULL, NULL, NULL),
+(106, '2025-08-08 09:45:58', NULL, NULL, NULL, NULL, NULL, NULL),
+(107, '2025-08-08 09:46:00', NULL, NULL, NULL, NULL, NULL, NULL),
+(108, '2025-08-08 09:46:00', NULL, NULL, NULL, NULL, NULL, NULL),
+(109, '2025-08-08 10:02:24', NULL, NULL, NULL, NULL, NULL, NULL),
+(110, '2025-08-08 10:02:28', NULL, NULL, NULL, NULL, NULL, NULL),
+(111, '2025-08-08 10:02:30', NULL, NULL, NULL, NULL, NULL, NULL),
+(112, '2025-08-08 10:02:31', NULL, NULL, NULL, NULL, NULL, NULL),
+(113, '2025-08-08 10:02:31', NULL, NULL, NULL, NULL, NULL, NULL),
+(114, '2025-08-08 10:02:33', NULL, NULL, NULL, NULL, NULL, NULL),
+(115, '2025-08-08 10:02:34', NULL, NULL, NULL, NULL, NULL, NULL),
+(116, '2025-08-08 10:02:34', NULL, NULL, NULL, NULL, NULL, NULL),
+(117, '2025-08-08 10:03:02', NULL, NULL, NULL, NULL, NULL, NULL),
+(118, '2025-08-08 10:03:02', NULL, NULL, NULL, NULL, NULL, NULL),
+(119, '2025-08-08 12:45:11', NULL, NULL, NULL, NULL, NULL, NULL),
+(120, '2025-08-08 12:45:32', NULL, NULL, NULL, NULL, NULL, NULL),
+(121, '2025-08-08 12:46:27', NULL, NULL, NULL, NULL, NULL, NULL);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `order_items`
+--
+
+CREATE TABLE `order_items` (
+  `id` int(11) NOT NULL,
+  `user_id` int(11) DEFAULT NULL,
+  `order_id` int(11) NOT NULL,
+  `product_id` int(11) NOT NULL,
+  `quantity` int(11) NOT NULL,
+  `unit_price` decimal(10,2) NOT NULL,
+  `line_total` decimal(10,2) NOT NULL,
+  `profit` decimal(10,2) DEFAULT NULL,
+  `total_profit` decimal(10,2) DEFAULT NULL,
+  `cost_price` decimal(10,2) DEFAULT NULL,
+  `product_name` varchar(50) DEFAULT NULL,
+  `created_at` datetime DEFAULT current_timestamp() ON UPDATE current_timestamp(),
+  `username` varchar(255) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `order_items`
+--
+
+INSERT INTO `order_items` (`id`, `user_id`, `order_id`, `product_id`, `quantity`, `unit_price`, `line_total`, `profit`, `total_profit`, `cost_price`, `product_name`, `created_at`, `username`) VALUES
+(1, 3, 1, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(2, 3, 2, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(3, 3, 3, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(4, 3, 4, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(5, 3, 5, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(6, 3, 6, 2, 2, 75.00, 150.00, 22.50, 45.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(7, 3, 7, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(8, 3, 8, 2, 4, 75.00, 300.00, 22.50, 90.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(9, 3, 9, 2, 4, 75.00, 300.00, 22.50, 90.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(10, 3, 10, 2, 4, 75.00, 300.00, 22.50, 90.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(11, 3, 11, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(12, 3, 12, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(13, 3, 13, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(14, 3, 14, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(15, 3, 15, 2, 5, 75.00, 375.00, 22.50, 112.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(16, 3, 16, 2, 8, 75.00, 600.00, 22.50, 180.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(17, 3, 17, 1, 1, 70.00, 70.00, 21.00, 21.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(18, 3, 18, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(19, 3, 19, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(20, 3, 20, 2, 9, 75.00, 675.00, 22.50, 202.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(21, 3, 21, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(22, 3, 22, 2, 2, 75.00, 150.00, 22.50, 45.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(23, 3, 23, 2, 2, 75.00, 150.00, 22.50, 45.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(24, 3, 24, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(25, 3, 25, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(26, 3, 26, 2, 4, 75.00, 300.00, 22.50, 90.00, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(27, 3, 27, 2, 3, 75.00, 225.00, 22.50, 67.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(28, 3, 28, 2, 5, 75.00, 375.00, 22.50, 112.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(29, 3, 29, 2, 5, 75.00, 375.00, 22.50, 112.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(30, 3, 30, 2, 5, 75.00, 375.00, 22.50, 112.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(31, 3, 31, 2, 7, 75.00, 525.00, 22.50, 157.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(32, 3, 32, 1, 4, 75.00, 300.00, 22.50, 90.00, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(33, 3, 33, 1, 4, 70.00, 280.00, 21.00, 84.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(34, 3, 34, 1, 4, 70.00, 280.00, 21.00, 84.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(35, 3, 35, 1, 4, 70.00, 280.00, 21.00, 84.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(36, 3, 36, 1, 4, 70.00, 280.00, 21.00, 84.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(37, 3, 37, 1, 4, 70.00, 280.00, 21.00, 84.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(38, 3, 38, 1, 2, 75.00, 150.00, 22.50, 45.00, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(39, 3, 39, 1, 3, 70.00, 210.00, 21.00, 63.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(40, 3, 40, 1, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(41, 3, 41, 1, 1, 70.00, 70.00, 21.00, 21.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(42, 3, 42, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(43, 3, 43, 2, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'COLD BREWED\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(44, 3, 44, 1, 2, 75.00, 150.00, 22.50, 45.00, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(45, 3, 45, 1, 1, 70.00, 70.00, 21.00, 21.00, 49.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(46, 3, 46, 3, 1, 100.00, 100.00, 30.00, 30.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(47, 3, 47, 3, 3, 100.00, 300.00, 30.00, 90.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(48, 3, 48, 3, 4, 100.00, 400.00, 30.00, 120.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(49, 3, 49, 3, 4, 100.00, 400.00, 30.00, 120.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(50, 3, 50, 3, 4, 100.00, 400.00, 30.00, 120.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(51, 3, 51, 3, 4, 100.00, 400.00, 30.00, 120.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(52, 3, 52, 3, 4, 100.00, 400.00, 30.00, 120.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(53, 3, 53, 3, 6, 100.00, 600.00, 30.00, 180.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(54, 3, 54, 3, 7, 100.00, 700.00, 30.00, 210.00, 70.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(55, 3, 55, 1, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(56, 3, 56, 1, 1, 75.00, 75.00, 22.50, 22.50, 52.50, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(57, 3, 57, 1, 4, 50.00, 200.00, 15.00, 60.00, 35.00, 'HOT BREWED COFFEE', '2025-08-06 20:24:53', 'leoncarlo'),
+(58, 3, 58, 19, 4, 50.00, 200.00, 15.00, 60.00, 35.00, 'BABANA BREAD\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(59, 3, 59, 3, 4, 50.00, 200.00, 15.00, 60.00, 35.00, 'VANILLA SWEET CREAM COLD BREW\r\n', '2025-08-06 20:24:53', 'leoncarlo'),
+(60, 3, 60, 4, 3, 100.00, 300.00, 30.00, 90.00, 70.00, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(61, 3, 61, 4, 3, 100.00, 300.00, 30.00, 90.00, 70.00, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(62, 3, 62, 4, 3, 100.00, 300.00, 30.00, 90.00, 70.00, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(63, 3, 63, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(64, 3, 64, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(65, 3, 65, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(66, 3, 66, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(67, 3, 67, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(68, 3, 68, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(69, 3, 69, 4, 1, 1.00, 1.00, 0.30, 0.30, 0.70, 'DARK CARAMEL NITRO COLD BREW', '2025-08-06 20:24:53', 'leoncarlo'),
+(70, NULL, 70, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-06 22:02:51', NULL),
+(71, NULL, 71, 6, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-06 22:14:01', NULL),
+(72, NULL, 72, 6, 1, 80.00, 80.00, NULL, NULL, NULL, NULL, '2025-08-06 22:14:19', NULL),
+(73, NULL, 73, 4, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 22:21:00', NULL),
+(74, NULL, 74, 3, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 22:21:03', NULL),
+(75, NULL, 75, 6, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-06 22:21:33', NULL),
+(76, NULL, 76, 5, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-06 22:28:41', NULL),
+(77, NULL, 77, 7, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 22:28:45', NULL),
+(78, NULL, 78, 6, 1, 80.00, 80.00, NULL, NULL, NULL, NULL, '2025-08-06 22:28:50', NULL),
+(79, NULL, 79, 7, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-06 22:28:55', NULL),
+(80, NULL, 80, 9, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-06 23:04:55', NULL),
+(81, NULL, 81, 10, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 23:05:00', NULL),
+(82, NULL, 82, 11, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 23:05:05', NULL),
+(83, NULL, 83, 10, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-06 23:05:09', NULL),
+(84, NULL, 84, 11, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 23:05:12', NULL),
+(85, NULL, 85, 12, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-06 23:05:15', NULL),
+(86, NULL, 86, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:16', NULL),
+(87, NULL, 87, 2, 1, 75.00, 75.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:21', NULL),
+(88, NULL, 88, 1, 1, 75.00, 75.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:26', NULL),
+(89, NULL, 89, 3, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:28', NULL),
+(90, NULL, 90, 4, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:30', NULL),
+(91, NULL, 91, 6, 1, 80.00, 80.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:40', NULL),
+(92, NULL, 92, 7, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:42', NULL),
+(93, NULL, 93, 6, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:44', NULL),
+(94, NULL, 94, 5, 1, 80.00, 80.00, NULL, NULL, NULL, NULL, '2025-08-07 00:05:46', NULL),
+(95, NULL, 95, 13, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-07 00:06:02', NULL),
+(96, NULL, 96, 14, 1, 60.00, 60.00, NULL, NULL, NULL, NULL, '2025-08-07 00:06:06', NULL),
+(97, NULL, 97, 15, 1, 80.00, 80.00, NULL, NULL, NULL, NULL, '2025-08-07 00:06:08', NULL),
+(98, NULL, 98, 16, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-07 00:06:09', NULL),
+(99, NULL, 99, 22, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-07 08:43:46', NULL),
+(100, NULL, 100, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:48', NULL),
+(101, NULL, 101, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:48', NULL),
+(102, NULL, 102, 1, 1, 75.00, 75.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:52', NULL),
+(103, NULL, 103, 1, 1, 75.00, 75.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:52', NULL),
+(104, NULL, 104, 3, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:55', NULL),
+(105, NULL, 105, 4, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:58', NULL),
+(106, NULL, 106, 4, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-08 09:45:58', NULL),
+(107, NULL, 107, 4, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-08 09:46:00', NULL),
+(108, NULL, 108, 4, 2, 100.00, 200.00, NULL, NULL, NULL, NULL, '2025-08-08 09:46:00', NULL),
+(109, NULL, 109, 3, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:24', NULL),
+(110, NULL, 110, 4, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:28', NULL),
+(111, NULL, 111, 3, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:30', NULL),
+(112, NULL, 112, 1, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:31', NULL),
+(113, NULL, 113, 1, 1, 100.00, 100.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:31', NULL),
+(114, NULL, 114, 2, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:34', NULL),
+(115, NULL, 115, 2, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:34', NULL),
+(116, NULL, 116, 2, 1, 70.00, 70.00, NULL, NULL, NULL, NULL, '2025-08-08 10:02:34', NULL),
+(117, NULL, 117, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 10:03:02', NULL),
+(118, NULL, 118, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 10:03:02', NULL),
+(119, NULL, 119, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 12:45:11', NULL),
+(120, NULL, 120, 1, 1, 75.00, 75.00, NULL, NULL, NULL, NULL, '2025-08-08 12:45:32', NULL),
+(121, NULL, 121, 2, 1, 50.00, 50.00, NULL, NULL, NULL, NULL, '2025-08-08 12:46:27', NULL);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `products`
+--
+
+CREATE TABLE `products` (
+  `id` int(11) NOT NULL,
+  `name` varchar(100) NOT NULL,
+  `price` decimal(10,2) NOT NULL,
+  `stock` int(11) NOT NULL DEFAULT 0,
+  `profit` decimal(10,2) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `products`
+--
+
+INSERT INTO `products` (`id`, `name`, `price`, `stock`, `profit`) VALUES
+(1, 'HOT BREWED COFFEE', 70.00, 50, 21.00),
+(2, 'COLD BREWED\r\n', 75.00, 53, 22.50),
+(3, 'VANILLA SWEET CREAM COLD BREW\r\n', 100.00, 90, 30.00),
+(4, 'DARK CARAMEL NITRO COLD BREW', 100.00, 73, 30.00),
+(5, 'ESPRESSO\r\n', 70.00, 98, 21.00),
+(6, 'ESPRESSO MACCHIATO\r\n', 80.00, 94, 24.00),
+(7, 'Iced Caramel Macchiato\r\n', 100.00, 96, 30.00),
+(8, 'Iced Cappuccino\r\n', 100.00, 100, 30.00),
+(9, 'CHOCOLATE CREAM FRAPPUCCINO\r\n', 100.00, 99, 30.00),
+(10, 'WHITE CHOCOLATE CREAM FRAPPUCCINO\r\n', 100.00, 97, 30.00),
+(11, 'CHOCOLATE CHIP CREAM FRAPPUCCINO\r\n', 100.00, 98, 30.00),
+(12, 'CARAMEL CREAM FRAPPUCCINO', 100.00, 99, 30.00),
+(13, 'New York Cheesecake\r\n', 60.00, 99, 18.00),
+(14, 'Blueberry Licious Cheesecake', 80.00, 99, 24.00),
+(15, 'Classic Chocolate Cake\r\n', 75.00, 99, 22.50),
+(16, 'Banoffee Pie\r\n', 70.00, 99, 21.00),
+(17, 'CHOCOLATE DIPPED DOUGHNUT\r\n', 60.00, 100, 18.00),
+(18, 'BELGIAN WAFFLE\r\n', 40.00, 100, 12.00),
+(19, 'BABANA BREAD\r\n', 50.00, 96, 15.00),
+(20, 'BACON BELGIAN WAFFLE', 60.00, 100, 18.00),
+(21, 'Roasted Ham, Egg, & Cheese on Croissant Bun\r\n', 60.00, 100, 18.00),
+(22, 'SPAM® Classic, Egg & Cheese on Potato Bread\r\n', 70.00, 99, 21.00),
+(23, 'Spanish Chorizo, Egg and Mozzarella Cheese on Whole Wheat Pandesal\\\r\n', 70.00, 100, 21.00),
+(24, 'Turkey Ham, Egg White And Fontina Cheese On Whole Wheat English Muffin', 70.00, 100, 21.00);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `users`
+--
+
+CREATE TABLE `users` (
+  `id` int(11) NOT NULL,
+  `username` varchar(50) NOT NULL,
+  `password` varchar(255) NOT NULL,
+  `role` varchar(10) DEFAULT 'user',
+  `contact` varchar(20) DEFAULT NULL,
+  `barangay` varchar(100) DEFAULT NULL,
+  `other_address` varchar(255) DEFAULT NULL,
+  `users_id` int(11) DEFAULT NULL,
+  `email` varchar(50) DEFAULT NULL,
+  `fulname` varchar(50) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`id`, `username`, `password`, `role`, `contact`, `barangay`, `other_address`, `users_id`, `email`, `fulname`) VALUES
+(1, 'leon', 'parcarey', 'admin', NULL, NULL, NULL, NULL, NULL, NULL),
+(3, 'leoncarlo', 'parcarey', 'user', '09942577283', 'san', '021 velasquez ave.', NULL, 'parcareyleon25@gmail.com', 'Leon carlo S. Parcarey');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `orders`
+--
+ALTER TABLE `orders`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `product_id` (`product_id`);
+
+--
+-- Indexes for table `order_items`
+--
+ALTER TABLE `order_items`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `order_id` (`order_id`),
+  ADD KEY `product_id` (`product_id`);
+
+--
+-- Indexes for table `products`
+--
+ALTER TABLE `products`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `contact` (`id`,`username`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `orders`
+--
+ALTER TABLE `orders`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=122;
+
+--
+-- AUTO_INCREMENT for table `order_items`
+--
+ALTER TABLE `order_items`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=122;
+
+--
+-- AUTO_INCREMENT for table `products`
+--
+ALTER TABLE `products`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=43;
+
+--
+-- AUTO_INCREMENT for table `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+
+--
+-- Constraints for dumped tables
+--
+
+--
+-- Constraints for table `orders`
+--
+ALTER TABLE `orders`
+  ADD CONSTRAINT `orders_ibfk_1` FOREIGN KEY (`product_id`) REFERENCES `products` (`id`);
+
+--
+-- Constraints for table `order_items`
+--
+ALTER TABLE `order_items`
+  ADD CONSTRAINT `order_items_ibfk_1` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`),
+  ADD CONSTRAINT `order_items_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `products` (`id`);
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
